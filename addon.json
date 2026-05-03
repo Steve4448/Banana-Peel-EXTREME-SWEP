@@ -1,0 +1,12 @@
+{
+	"title"		:	"Banana Peel EXTREME Thrower SWEP",
+	"type"		:	"weapon",
+	"tags"		:	["fun"],
+	"ignore"	:	[
+		"*.png",
+		"*.jpg",
+		"*.gma",
+		"*.smd",
+		"*.qc"
+	]
+}
